@@ -1,0 +1,80 @@
+:root {
+    --primary-color: #ff6b35;
+    --bg-dark: #0a0a0a;
+    --card-bg: #1a1a1a;
+    --text-main: #ffffff;
+    --text-dim: #b0b0b0;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    margin: 0; line-height: 1.8; scroll-behavior: smooth;
+}
+
+.container { width: 90%; max-width: 1200px; margin: auto; }
+
+/* Welcome Overlay */
+.welcome-overlay {
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    background: #000; display: flex; justify-content: center; align-items: center;
+    z-index: 9999; transition: transform 0.8s cubic-bezier(0.7, 0, 0.3, 1);
+}
+.hide-welcome { transform: translateY(-100%); }
+
+.logo-circle {
+    width: 120px; height: 120px; background: #1a1a1a;
+    border: 3px solid var(--primary-color); border-radius: 50%;
+    display: flex; justify-content: center; align-items: center;
+    margin: 0 auto 20px; font-size: 3.5rem; color: var(--primary-color);
+}
+
+.enter-btn {
+    background: var(--primary-color); color: white; border: none;
+    padding: 15px 45px; border-radius: 30px; cursor: pointer; font-weight: bold;
+}
+
+/* Header */
+.blog-header { background: var(--card-bg); padding: 40px 0; text-align: center; border-bottom: 3px solid var(--primary-color); }
+.back-to-welcome { background: transparent; color: var(--primary-color); border: 1px solid var(--primary-color); padding: 5px 15px; border-radius: 20px; cursor: pointer; margin-bottom: 10px; }
+
+/* Main Layout */
+.main-layout { display: flex; gap: 40px; margin-top: 40px; }
+.content-area { flex: 3; }
+.sidebar { flex: 1; }
+.sticky-sidebar { position: sticky; top: 20px; }
+
+/* Blog Post Styling */
+.blog-post {
+    background: var(--card-bg); padding: 30px; border-radius: 15px;
+    margin-bottom: 40px; border-right: 6px solid var(--primary-color);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+/* Colors by Level */
+#level1 { border-right-color: #2ecc71; }
+#level2 { border-right-color: #3498db; }
+#level3 { border-right-color: #9b59b6; }
+#level4 { border-right-color: #f1c40f; }
+#level5 { border-right-color: #e67e22; }
+#level6 { border-right-color: #e74c3c; }
+.featured-tips { border: 1px solid #f1c40f; }
+
+/* Interactive Elements */
+.vocab-table { width: 100%; border-collapse: collapse; margin: 15px 0; }
+.vocab-table td { padding: 12px; border: 1px solid #333; cursor: pointer; transition: 0.2s; }
+.vocab-table tr:hover { background: #222; color: var(--primary-color); }
+
+.blog-list li { background: #222; padding: 12px; margin: 10px 0; border-radius: 8px; cursor: pointer; }
+.blog-list li:hover { background: var(--primary-color); }
+
+.advice-card { background: #000; padding: 15px; margin-bottom: 10px; border-radius: 8px; border-right: 3px solid #f1c40f; }
+.quote-box { background: #000; padding: 20px; border-radius: 10px; text-align: center; font-style: italic; border: 1px dashed var(--primary-color); }
+
+/* Sidebar */
+.sidebar-box { background: var(--card-bg); padding: 20px; border-radius: 15px; margin-bottom: 25px; }
+.sidebar-box input { width: 100%; padding: 10px; background: #000; border: 1px solid #444; color: white; border-radius: 5px; }
+.sidebar-box a { color: var(--text-dim); text-decoration: none; display: block; padding: 8px 0; border-bottom: 1px solid #333; }
+
+@media (max-width: 900px) { .main-layout { flex-direction: column; } }
